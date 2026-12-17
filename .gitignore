@@ -1,0 +1,30 @@
+# Konfigurasi & kredensial lokal / rahasia
+config.php
+*.env
+*.env.*
+!*.env.example
+
+# File arsip, backup & deploy
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+*.bak
+
+# File hasil export / laporan data sementara
+*.csv
+*.xlsx
+*.xls
+
+# File log & cache lokal
+*.log
+*.cache
+
+# File sistem operasi & pengaturan editor lokal
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.sql
